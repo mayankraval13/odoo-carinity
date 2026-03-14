@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "Smooth page transitions and staggered reveals for a premium feel"
+  "recharts": "Analytics charts for the dashboard"
+  "date-fns": "Easy and localized date formatting for the movement ledger"
+  "react-hook-form": "Robust form state management"
+  "@hookform/resolvers": "Zod validation resolver for forms"
+  "zod": "Schema validation for forms and data"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes without style conflicts"
+
+images:
+  - path: "artifacts/coreinventory/public/images/login-bg.png"
+    description: "Abstract modern dark SaaS background, deep navy and slate gradient mesh with subtle geometric glowing blue lines, extremely minimal, professional"
+    aspect_ratio: "16:9"
+
+notes:
+  - The API uses a standard Bearer token in the Authorization header. We will implement a global fetch interceptor to attach it.
+  - Using generated Orval hooks from `@workspace/api-client-react`.
